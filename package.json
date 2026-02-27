@@ -1,0 +1,17 @@
+{
+  "name": "univerui",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@univerjs/preset-docs-core": "^0.15.5",
+    "@univerjs/preset-sheets-core": "^0.15.5",
+    "@univerjs/presets": "^0.15.5",
+    "vite": "^7.3.1"
+  }
+}
